@@ -1,0 +1,12 @@
+# Sample YOLO dataset configuration for custom training.
+# Run `python scripts/prepare_sample_dataset.py` to generate this synthetic dataset,
+# or point `path` to your own YOLO-formatted dataset (e.g., exported from Roboflow / CVAT).
+
+path: ../datasets/shapes_sample
+train: images/train
+val: images/val
+
+names:
+  0: circle
+  1: square
+  2: triangle

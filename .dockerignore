@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+datasets/
+.git/
+.pytest_cache/
+.ruff_cache/
+*.mp4
+*.avi

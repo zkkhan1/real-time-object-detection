@@ -1,0 +1,16 @@
+services:
+  visionpulse:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: visionpulse-app
+    ports:
+      - "8000:8000"
+    environment:
+      - VISION_MODEL_PATH=${VISION_MODEL_PATH:-yolov8n-oiv7.pt}
+      - VISION_BACKEND=${VISION_BACKEND:-auto}
+      - VISION_DEFAULT_CONFIDENCE=${VISION_DEFAULT_CONFIDENCE:-0.30}
+      - VISION_DEFAULT_IOU=${VISION_DEFAULT_IOU:-0.45}
+    volumes:
+      - ./runs:/app/runs
+    restart: unless-stopped
